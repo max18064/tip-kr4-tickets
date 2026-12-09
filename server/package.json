@@ -1,0 +1,13 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "setup-db": "node --env-file-if-exists=.env setup-db.js",
+    "test": "node --test test/validation.test.js",
+    "test:http": "node --env-file-if-exists=.env --test test/http.test.js"
+  },
+  "dependencies": { "express": "^5.1.0", "pg": "^8.16.0" }
+}

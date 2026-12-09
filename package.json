@@ -1,0 +1,15 @@
+{
+  "name": "tip-kr4-tickets",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": ["client", "server"],
+  "scripts": {
+    "setup-db": "npm run setup-db -w server",
+    "server": "npm run start -w server",
+    "client": "npm run dev -w client",
+    "build": "npm run build -w client",
+    "test": "npm run test -w server",
+    "test:http": "npm run test:http -w server"
+  },
+  "engines": { "node": ">=22.12.0" }
+}
